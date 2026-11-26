@@ -106,22 +106,22 @@ In a nutshell, these tools demonstrate that information gathering is a critical 
 
 *The following evidence were collected during the activities:*
 
-![](Screenshot1-GHDB.png)
+![](Screenshots/Screenshot1-GHDB.png)
 
-![](Screenshot2-GHDB.png)
+![](Screenshots/Screenshot2-GHDB.png)
 
-![](Screenshot3-Maltego.png)
+![](Screenshots/Screenshot3-Maltego.png)
 
-![](Screenshot4-theHarvester.png)
+![](Screenshots/Screenshot4-theHarvester.png)
 
-![](Screenshot5-theHarvester.png)
+![](Screenshots/Screenshot5-theHarvester.png)
 
-![](Screenshot6-theHarvester.png)
+![](Screenshots/Screenshot6-theHarvester.png)
 
-![](Screenshot7-theHarvester.png)
+![](Screenshots/Screenshot7-theHarvester.png)
 
-![](Screenshot8-theHarvester.png)
+![](Screenshots/Screenshot8-theHarvester.png)
 
-![](Screenshot9-theHarvester.png)
+![](Screenshots/Screenshot9-theHarvester.png)
 
-![](Screenshot10-theHarvester.png)
+![](Screenshots/Screenshot10-theHarvester.png)
